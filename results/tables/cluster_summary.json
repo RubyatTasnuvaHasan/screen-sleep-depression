@@ -1,0 +1,15 @@
+{
+  "k_selected": 3,
+  "chi2": 332.52865240490166,
+  "p": 6.198985106267818e-73,
+  "dof": 2,
+  "cramers_v": 0.2629311239997179,
+  "bootstrap_ARI_mean": 0.942143965544682,
+  "bootstrap_ARI_sd": 0.03705105999337588,
+  "silhouette": 0.26756783772339504,
+  "names": {
+    "C1": "Early chronotype / Low social jetlag / Long sleep",
+    "C2": "High social jetlag / Late chronotype / High screen",
+    "C3": "Poor sleep quality / Short sleep / High screen"
+  }
+}

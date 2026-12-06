@@ -1,0 +1,12 @@
+f,q05,q25,q50,q75,q95,feature
+screen_weekday_1to6,-0.0019,-0.0004,0.0000,0.0005,0.0028,Screen: weekday
+screen_weekend_1to6,-0.0022,-0.0005,0.0000,0.0004,0.0022,Screen: weekend
+sqi_disturbed_1to6,-0.0016,-0.0004,0.0000,0.0003,0.0016,Disturbed sleep
+social_jetlag_hours,-0.0024,-0.0005,0.0001,0.0013,0.0050,Social jetlag
+midsleep_weekend_hours,-0.0018,0.0001,0.0018,0.0038,0.0083,Weekend mid-sleep (chronotype)
+screen_normal_day_1to6,-0.0000,0.0016,0.0030,0.0047,0.0075,Screen: normal day
+sqi_repeated_awake_1to6,0.0016,0.0037,0.0055,0.0078,0.0114,Repeated awakenings
+avg_sleep_hours,0.0033,0.0063,0.0091,0.0122,0.0188,Sleep duration
+sqi_early_awake_1to6,0.0130,0.0172,0.0201,0.0236,0.0296,Early awakening
+sqi_fall_asleep_1to6,0.0314,0.0371,0.0416,0.0471,0.0571,Difficulty falling asleep
+is_girl,0.0414,0.0554,0.0627,0.0688,0.0763,Sex (girl)

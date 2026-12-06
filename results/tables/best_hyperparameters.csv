@@ -1,0 +1,9 @@
+,best_params
+Logistic Regression,"{'clf__C': 0.03335, 'clf__penalty': 'l1'}"
+KNN,"{'clf__n_neighbors': 387, 'clf__p': 2, 'clf__weights': 'distance'}"
+SVM,"{'clf__C': 0.19762, 'clf__gamma': 0.00748}"
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 98}"
+Random Forest,"{'max_depth': 11, 'max_features': 0.23252, 'min_samples_leaf': 55}"
+AdaBoost,"{'learning_rate': 0.0465, 'n_estimators': 409}"
+Bagging,"{'estimator__max_depth': 3, 'estimator__min_samples_leaf': 40, 'max_features': 0.59112, 'max_samples': 0.87768}"
+XGBoost,"{'colsample_bytree': 0.659, 'learning_rate': 0.01391, 'max_depth': 2, 'min_child_weight': 13, 'n_estimators': 332, 'reg_lambda': 0.5027, 'subsample': 0.66586}"

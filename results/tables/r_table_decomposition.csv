@@ -1,0 +1,4 @@
+analysis,direct (mean),direct q05,direct q95,total (mean),total q05,total q95,share absorbed by sleep,absorbed q05,absorbed q95
+girls_bdi14,0.0008,-0.0062,0.0073,0.0647,0.0316,0.0915,0.9874,0.9220,1.0817
+boys_bdi14,0.0074,-0.0044,0.0215,0.0935,0.0234,0.1352,0.9205,0.8001,1.0152
+all_bdi14,0.0006,-0.0046,0.0048,0.0303,0.0122,0.0445,0.9810,0.9003,1.2848

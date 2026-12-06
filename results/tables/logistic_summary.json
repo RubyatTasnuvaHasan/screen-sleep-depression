@@ -1,0 +1,8 @@
+{
+  "overall_pseudo_r2": 0.1414201872958083,
+  "boy_pseudo_r2": 0.10881409819007104,
+  "girl_pseudo_r2": 0.0896582571628487,
+  "interaction_LR_chi2": 11.989601520673205,
+  "interaction_LR_df": 5.0,
+  "interaction_LR_p": 0.034930541829704474
+}

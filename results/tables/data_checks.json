@@ -1,0 +1,16 @@
+{
+  "n_rows": 4810,
+  "n_missing_values": 0,
+  "n_duplicate_ids": 0,
+  "bdi_items_sum_equals_total": true,
+  "depressed_equals_bdi_ge_14": true,
+  "corr_screen_index_vs_item_mean": 0.9999999641034233,
+  "corr_sleep_index_vs_item_mean": 1.0,
+  "prevalence_depressed": 0.16361746361746363,
+  "n_boys": 2446,
+  "n_girls": 2364,
+  "n_negative_social_jetlag": 38,
+  "alpha_screen": 0.771043842531067,
+  "alpha_sleep_quality": 0.7426095648965714,
+  "alpha_bdi": 0.9079149273322837
+}

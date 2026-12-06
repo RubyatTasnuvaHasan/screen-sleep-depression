@@ -1,0 +1,62 @@
+{
+  "ANN": {
+    "config": {
+      "units": [
+        128,
+        64,
+        32
+      ],
+      "dropout": 0.4,
+      "lr": 0.003
+    },
+    "lambda": 0.0
+  },
+  "LSTM": {
+    "config": {
+      "units": [
+        32
+      ],
+      "dropout": 0.2,
+      "lr": 0.003
+    },
+    "lambda": 0.0
+  },
+  "Bi-LSTM": {
+    "config": {
+      "units": [
+        32
+      ],
+      "dropout": 0.2,
+      "lr": 0.003
+    },
+    "lambda": 0.0
+  },
+  "1D-CNN": {
+    "config": {
+      "units": [
+        32,
+        64
+      ],
+      "dropout": 0.4,
+      "lr": 0.003
+    },
+    "lambda": 0.0
+  },
+  "MTL-ANN": {
+    "config": {
+      "units": [
+        128,
+        64,
+        32
+      ],
+      "dropout": 0.2,
+      "lr": 0.003
+    },
+    "lambda": 1.0
+  },
+  "mtl_regression_head": {
+    "R2": 0.16804510391118332,
+    "MAE": 4.515012868234756,
+    "RMSE": 6.931451404781627
+  }
+}

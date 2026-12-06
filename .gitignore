@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Fitted models are large and fully reproducible with `python main.py`
+results/models/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Office lock files
+~$*
+
+# Stray outputs from running all_models.py outside results/notebook/
+/model_results.*
+/src/model_results.*
+/results/model_results.*
+paper/

@@ -1,0 +1,22 @@
+,OR,CI low,CI high,p,Model
+Sex (girl),2.8887,2.4104,3.4620,0.0000,All (adjusted for sex)
+Screen-time index,1.0981,1.0087,1.1956,0.0309,All (adjusted for sex)
+Poor sleep-quality index,1.7620,1.6311,1.9034,0.0000,All (adjusted for sex)
+Sleep duration (h),0.8510,0.7559,0.9582,0.0077,All (adjusted for sex)
+Weekend mid-sleep (chronotype),1.1997,0.9731,1.4790,0.0882,All (adjusted for sex)
+Social jetlag (h),1.0035,0.8411,1.1973,0.9688,All (adjusted for sex)
+Screen-time index,1.2624,1.0910,1.4608,0.0018,Boys
+Poor sleep-quality index,1.9903,1.7190,2.3045,0.0000,Boys
+Sleep duration (h),0.8324,0.6732,1.0292,0.0903,Boys
+Weekend mid-sleep (chronotype),1.2313,0.8524,1.7785,0.2675,Boys
+Social jetlag (h),0.9383,0.6848,1.2857,0.6920,Boys
+Screen-time index,1.0257,0.9237,1.1390,0.6344,Girls
+Poor sleep-quality index,1.6887,1.5431,1.8480,0.0000,Girls
+Sleep duration (h),0.8610,0.7462,0.9935,0.0404,Girls
+Weekend mid-sleep (chronotype),1.1677,0.9049,1.5068,0.2333,Girls
+Social jetlag (h),1.0588,0.8551,1.3109,0.6002,Girls
+Girl x Screen-time index,0.8125,0.6789,0.9724,0.0235,Sex interaction terms
+Girl x Poor sleep-quality index,0.8484,0.7143,1.0078,0.0612,Sex interaction terms
+Girl x Sleep duration (h),1.0344,0.8008,1.3361,0.7958,Sex interaction terms
+Girl x Weekend mid-sleep (chronotype),0.9484,0.6063,1.4835,0.8164,Sex interaction terms
+Girl x Social jetlag (h),1.1284,0.7712,1.6509,0.5340,Sex interaction terms

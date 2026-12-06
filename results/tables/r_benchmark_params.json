@@ -1,0 +1,75 @@
+{
+  "Logistic Regression": {
+    "clf__C": 0.004982752357076452,
+    "clf__penalty": "l2"
+  },
+  "KNN": {
+    "clf__n_neighbors": 387,
+    "clf__p": 2,
+    "clf__weights": "distance"
+  },
+  "SVM": {
+    "clf__C": 0.59874749104614,
+    "clf__gamma": 0.001378323745500718
+  },
+  "Decision Tree": {
+    "criterion": "entropy",
+    "max_depth": 5,
+    "min_samples_leaf": 98
+  },
+  "Random Forest": {
+    "max_depth": 11,
+    "max_features": 0.23251528890399842,
+    "min_samples_leaf": 55
+  },
+  "AdaBoost": {
+    "learning_rate": 0.04649617447336333,
+    "n_estimators": 409
+  },
+  "Bagging": {
+    "estimator__max_depth": 4,
+    "estimator__min_samples_leaf": 13,
+    "max_features": 0.5079831261101071,
+    "max_samples": 0.6154469128110744
+  },
+  "XGBoost": {
+    "colsample_bytree": 0.6590017374859319,
+    "learning_rate": 0.013905315749737282,
+    "max_depth": 2,
+    "min_child_weight": 13,
+    "n_estimators": 332,
+    "reg_lambda": 0.5027022362089214,
+    "subsample": 0.6658623412571767
+  },
+  "ANN": {
+    "units": [
+      128,
+      64,
+      32
+    ],
+    "dropout": 0.4,
+    "lr": 0.003
+  },
+  "LSTM": {
+    "units": [
+      32
+    ],
+    "dropout": 0.2,
+    "lr": 0.001
+  },
+  "Bi-LSTM": {
+    "units": [
+      64
+    ],
+    "dropout": 0.4,
+    "lr": 0.001
+  },
+  "1D-CNN": {
+    "units": [
+      16,
+      32
+    ],
+    "dropout": 0.4,
+    "lr": 0.003
+  }
+}

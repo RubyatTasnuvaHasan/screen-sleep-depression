@@ -1,0 +1,6 @@
+analysis,bootstraps,best AUC (median over bootstraps),Rashomon set size median,Rashomon set size min,Rashomon set size max,share LR,share DT,share RF,share XGB,share MLP,share KNN
+all_bdi14,50,0.7713,17.0000,9,26,0.3497,0.0000,0.1142,0.1445,0.3310,0.0606
+girls_bdi14,50,0.7154,12.0000,7,24,0.4003,0.0000,0.0906,0.0921,0.3474,0.0695
+boys_bdi14,50,0.7558,6.5000,1,21,0.3059,0.0000,0.0851,0.0239,0.5133,0.0718
+all_nonsomatic,30,0.7656,15.5000,10,26,0.3724,0.0000,0.1088,0.1046,0.3577,0.0565
+all_bdi20,30,0.7782,12.0000,4,18,0.4375,0.0000,0.0511,0.0256,0.4773,0.0085

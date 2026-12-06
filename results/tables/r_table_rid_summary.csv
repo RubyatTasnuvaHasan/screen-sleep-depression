@@ -1,0 +1,32 @@
+analysis,group,measure,median,q05,q25,q75,q95,P(<=delta),P(<=0),existence: best model without group in Rashomon set
+all_bdi14,Screen time,Direct (LOCO refit),0.0008,-0.0046,-0.0006,0.0021,0.0048,0.9566,0.3493,1.0000
+all_bdi14,Screen time,Model reliance (permutation),0.0033,-0.0010,0.0017,0.0052,0.0089,0.7360,0.0932,
+all_bdi14,Sleep,Direct (LOCO refit),0.0906,0.0754,0.0849,0.0976,0.1126,0.0000,0.0000,0.0000
+all_bdi14,Sleep,Model reliance (permutation),0.1674,0.1445,0.1574,0.1792,0.1970,0.0000,0.0000,
+all_bdi14,Sex,Direct (LOCO refit),0.0305,0.0191,0.0270,0.0354,0.0428,0.0000,0.0000,0.0000
+all_bdi14,Sex,Model reliance (permutation),0.0620,0.0410,0.0550,0.0690,0.0780,0.0000,0.0000,
+all_bdi14,Screen time,Total (sleep unavailable),0.0325,0.0122,0.0263,0.0372,0.0445,0.0336,0.0297,
+girls_bdi14,Screen time,Direct (LOCO refit),0.0008,-0.0062,-0.0016,0.0033,0.0073,0.8880,0.3951,1.0000
+girls_bdi14,Screen time,Model reliance (permutation),0.0042,-0.0017,0.0015,0.0075,0.0133,0.5675,0.1403,
+girls_bdi14,Sleep,Direct (LOCO refit),0.1453,0.1185,0.1357,0.1552,0.1731,0.0000,0.0000,0.0000
+girls_bdi14,Sleep,Model reliance (permutation),0.2027,0.1668,0.1846,0.2192,0.2408,0.0000,0.0000,
+girls_bdi14,Screen time,Total (sleep unavailable),0.0649,0.0316,0.0531,0.0771,0.0915,0.0036,0.0036,
+boys_bdi14,Screen time,Direct (LOCO refit),0.0066,-0.0044,0.0029,0.0108,0.0215,0.3845,0.1237,0.6800
+boys_bdi14,Screen time,Model reliance (permutation),0.0161,0.0027,0.0105,0.0227,0.0359,0.0870,0.0135,
+boys_bdi14,Sleep,Direct (LOCO refit),0.1570,0.1099,0.1379,0.1793,0.2301,0.0000,0.0000,0.0000
+boys_bdi14,Sleep,Model reliance (permutation),0.2262,0.1785,0.2060,0.2489,0.2779,0.0000,0.0000,
+boys_bdi14,Screen time,Total (sleep unavailable),0.0998,0.0234,0.0796,0.1134,0.1352,0.0297,0.0202,
+all_nonsomatic,Screen time,Direct (LOCO refit),0.0008,-0.0043,-0.0011,0.0025,0.0053,0.9379,0.3603,1.0000
+all_nonsomatic,Screen time,Model reliance (permutation),0.0041,-0.0004,0.0023,0.0061,0.0092,0.6238,0.0652,
+all_nonsomatic,Sleep,Direct (LOCO refit),0.0841,0.0687,0.0764,0.0898,0.1063,0.0000,0.0000,0.0000
+all_nonsomatic,Sleep,Model reliance (permutation),0.1580,0.1317,0.1489,0.1697,0.1894,0.0000,0.0000,
+all_nonsomatic,Sex,Direct (LOCO refit),0.0311,0.0171,0.0264,0.0360,0.0433,0.0000,0.0000,0.0000
+all_nonsomatic,Sex,Model reliance (permutation),0.0613,0.0403,0.0541,0.0692,0.0799,0.0000,0.0000,
+all_nonsomatic,Screen time,Total (sleep unavailable),0.0311,0.0115,0.0263,0.0367,0.0425,0.0314,0.0293,
+all_bdi20,Screen time,Direct (LOCO refit),0.0015,-0.0096,-0.0013,0.0035,0.0065,0.8852,0.3640,1.0000
+all_bdi20,Screen time,Model reliance (permutation),0.0062,-0.0014,0.0031,0.0089,0.0145,0.3925,0.0842,
+all_bdi20,Sleep,Direct (LOCO refit),0.0916,0.0664,0.0798,0.1028,0.1259,0.0000,0.0000,0.0000
+all_bdi20,Sleep,Model reliance (permutation),0.1788,0.1489,0.1656,0.1941,0.2148,0.0000,0.0000,
+all_bdi20,Sex,Direct (LOCO refit),0.0228,0.0081,0.0162,0.0275,0.0340,0.0333,0.0083,0.1000
+all_bdi20,Sex,Model reliance (permutation),0.0435,0.0225,0.0339,0.0523,0.0615,0.0000,0.0000,
+all_bdi20,Screen time,Total (sleep unavailable),0.0362,0.0048,0.0237,0.0433,0.0505,0.0492,0.0301,

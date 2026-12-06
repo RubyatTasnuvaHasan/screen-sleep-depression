@@ -1,0 +1,25 @@
+Group,Effect,Estimate,CI low,CI high,Significant,a path,b path
+Boy,Indirect via Poor sleep-quality index,0.0118,-0.0000,0.0235,False,0.0416,0.2845
+Boy,Indirect via Sleep duration (h),0.0305,0.0164,0.0462,True,-0.2395,-0.1273
+Boy,Indirect via Weekend mid-sleep (chronotype),0.0065,-0.0219,0.0349,False,0.2605,0.0251
+Boy,Indirect via Social jetlag (h),0.0021,-0.0125,0.0175,False,0.1528,0.0140
+Boy,Total indirect,0.0510,0.0314,0.0701,True,,
+Boy,Direct (c'),0.0865,0.0474,0.1262,True,,
+Boy,Total (c),0.1376,0.0964,0.1791,True,,
+Boy,Proportion mediated,0.3710,,,,,
+Girl,Indirect via Poor sleep-quality index,0.0409,0.0274,0.0549,True,0.1352,0.3025
+Girl,Indirect via Sleep duration (h),0.0295,0.0132,0.0484,True,-0.2733,-0.1078
+Girl,Indirect via Weekend mid-sleep (chronotype),0.0182,-0.0133,0.0489,False,0.3192,0.0571
+Girl,Indirect via Social jetlag (h),0.0048,-0.0128,0.0228,False,0.2179,0.0220
+Girl,Total indirect,0.0934,0.0725,0.1154,True,,
+Girl,Direct (c'),0.0475,0.0077,0.0867,True,,
+Girl,Total (c),0.1409,0.0994,0.1814,True,,
+Girl,Proportion mediated,0.6627,,,,,
+All,Indirect via Poor sleep-quality index,0.0305,0.0204,0.0408,True,0.0923,0.3308
+All,Indirect via Sleep duration (h),0.0380,0.0266,0.0508,True,-0.2563,-0.1483
+All,Indirect via Weekend mid-sleep (chronotype),-0.0111,-0.0315,0.0078,False,0.2865,-0.0387
+All,Indirect via Social jetlag (h),0.0110,0.0005,0.0229,True,0.1820,0.0605
+All,Total indirect,0.0685,0.0532,0.0828,True,,
+All,Direct (c'),0.0659,0.0401,0.0932,True,,
+All,Total (c),0.1344,0.1071,0.1616,True,,
+All,Proportion mediated,0.5094,,,,,

@@ -1,0 +1,7 @@
+approach,measure,median,q05,q95,share > delta,family counts
+Best single model per bootstrap,mr_screen,0.0035,-0.0000,0.0087,0.3000,
+Best single model per bootstrap,loco_screen,0.0014,-0.0021,0.0048,0.0400,
+Best single model per bootstrap,best-model family,,,,,"{'MLP': 32, 'LR': 16, 'XGB': 1, 'RF': 1}"
+"Fixed XGBoost (depth 2, lr 0.03)",mr_screen,0.0035,-0.0001,0.0095,0.3600,
+"Fixed XGBoost (depth 2, lr 0.03)",loco_screen,0.0019,-0.0042,0.0050,0.0600,
+"Fixed XGBoost (depth 2, lr 0.03)",best-model family,,,,,{'XGB': 50}

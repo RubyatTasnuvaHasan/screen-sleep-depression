@@ -1,0 +1,8 @@
+,screen_time_index,est_leisure_screen_hours,sleep_quality_index,avg_sleep_hours,midsleep_weekend_hours,social_jetlag_hours,bdi_total
+screen_time_index,1.0000,0.9467,0.0848,-0.2374,0.2796,0.1896,0.1455
+est_leisure_screen_hours,0.9467,1.0000,0.0643,-0.2109,0.2580,0.1760,0.1199
+sleep_quality_index,0.0848,0.0643,1.0000,-0.2779,0.1062,0.0172,0.3932
+avg_sleep_hours,-0.2374,-0.2109,-0.2779,1.0000,-0.4999,-0.2079,-0.2788
+midsleep_weekend_hours,0.2796,0.2580,0.1062,-0.4999,1.0000,0.8410,0.1647
+social_jetlag_hours,0.1896,0.1760,0.0172,-0.2079,0.8410,1.0000,0.0857
+bdi_total,0.1455,0.1199,0.3932,-0.2788,0.1647,0.0857,1.0000
